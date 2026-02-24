@@ -21,7 +21,7 @@
     "@perspective-dev/server": "~4.0.1",
     "@perspective-dev/viewer": "~4.0.1",
     "@perspective-dev/viewer-d3fc": "~4.0.1",
-    "@perspective-dev/viewer-datagrid": "~4.0.1",
+    "@perspective-dev/viewer-datagrid": "~4.2.0",
     "@perspective-dev/workspace": "~4.0.1",
     "perspective-summary": "~0.1.0",
     "react": "^19.2.3",
